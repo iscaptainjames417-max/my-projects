@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+  <head>
+    <link rel="stylesheet" href="weatherstlylesheet.css">
+    <title>www.weatherwebsite.com</title>
+  </head>
+  <body>
+
+
+
+    <!-- Navigating bar section-->
+    <div class="container">
+
+    </div>
+    <nav class="navbar">
+        <div class="navdiv">
+            <div class="logo"> e-knowledge💡</div>
+            <ul class="navstyle">
+                <li><a href="#" class="navlist">HOME</a></li>
+                <li><a href="#" class="navlist">ABOUT</a></li>
+                <li><a href="#" class="navlist">CONTACT</a></li>
+
+            
+                <button><a href="#" class="navlist">SIGNIN</a></button>
+                <button><a href="login e-knowledge.html" class="navlist">SIGNUP</a></button>
+            </ul>
+        </div>
+    </nav>
+
+
+
+
+    <!-- Image  Section-->
+
+    <div class="box-image"> </div>
+
+
+    <!--- Main Content-->
+    <section class="Temperature">
+        <div class="temperature-card">
+          <h2 id="temp-topic"> WHAT IS TEMPERATURE ? </h2>
+          <p id="temp-content"> 
+            <span id="temp-style">Temperature</span> is a measure of how hot or cold something is
+                                and plays a crucial role in many scientific, everyday, and industrial processes..
+                                It affects the behavior of matter, the functioning of living organisms, and the
+                                 performance of machines and systems. There are two primary units used for measuring
+                                  temperature: Celsius and Fahrenheit.<br><br>
+
+                                 
+                                  The Celsius scale is based on the freezing point of water (0°C) and the boiling point of water (100°C) 
+                                  at sea level, with 100 equal divisions between them. It's widely used around the world, especially in most 
+                                  countries,for everyday weather forecasting, scientific research, and cooking. <br><br>
+
+
+
+                                  The Fahrenheit scale is used primarily in the United States and some Caribbean nations. It was developed
+                                 by the German physicist Daniel Gabriel Fahrenheit in the early 18th century. The scale sets the freezing point 
+                                 of water at 32°F and the boiling point at 212°F, again at sea level.
+                                                      
+          </p>
+            
+        </div>
+    </section>
+
+    <!--TEMPERATURE CONVERSION APP-->
+
+    <section class="Temp-App">
+    
+<div class="Temp-Conversion">
+  <form>
+    <h1>TEMPERATURE CONVERSION APP</h1>
+    <input type="number" id="textbox" value="0"> <br>
+    <input type="radio" id="toFahrenheit">
+    <label for="toFahrenheit"> Celsius → Fahrenheit </label> <br>
+    <input type="radio" id="toCelsius">
+    <label for="toCelsius"> Fahrenheit→ Celsius</label> <br><br>
+    <button type="button" onclick="convert()" id="button-temp"> Submit</button>
+    <p id="result"></p>
+
+  </form>
+
+</div>
+    </section>
+
+
+<!--Footer-->
+<footer>
+  <div class="container">
+    <div class="row">
+
+                <!--First column-->
+      <div class="footer-col">
+        <h4>e-knowledge</h4>
+        <ul>
+             <li><a href="" > Tutorials</a></li>
+             <li><a href=""> Programming</a></li>
+             <li><a href=""> Development</a></li>
+             <li><a href=""> Technology</a></li>
+        </ul>
+      </div>
+                 <!--2nd column-->
+      <div class="footer-col">
+        <h4>Properties</h4>
+        <ul>
+             <li class="footer-list"><a href=""> Home</a></li>
+             <li class="footer-list"><a href=""> About</a></li>
+             <li class="footer-list"><a href=""> Contact Us</a></li>
+             <li class="footer-list"><a href=""> Team </a></li>
+             <li class="footer-list"><a href=""> Our History </a></li>
+        </ul>
+      </div>
+                 <!--3rd column-->
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+             <li class="footer-list"><a href=""> API Integration</a></li>
+             <li class="footer-list"><a href=""> Web Development</a></li>
+             <li class="footer-list"><a href=""> Mobile Development</a></li>
+            
+        </ul>
+      </div>
+
+                    <!--4th column-->
+
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+      <form action="">
+        <input type="text" placeholder="Your Name" class="InputName">
+        <input type="text" placeholder="Enter Your Email" class="InputYourEmail">
+        <input type="submit" value="Submit" class="InputSubmit">
+      </form>
+      </div>
+
+    </div>
+
+   <!--Displaying Social Icons-->
+   <hr>
+ <div class="row">
+  <div class="col">
+    <p>&#169; 2025 e-knowledge. All Rights Reserved. </p>
+
+  </div>
+ 
+
+ </div>
+</div>
+   
+</footer>
+
+
+
+<script src="weather.js"></script>
+
+
+  </body>
+  </html>
